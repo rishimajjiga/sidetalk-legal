@@ -1,0 +1,128 @@
+<title>SideTalk Privacy Policy</title>
+<style>
+  :root {
+    --ground:#fff; --surface:#F7F6FB; --line:#DCDCE4; --ink:#101014;
+    --muted:#5A5A66; --accent:#7C5CF0; --band:#DFD5FE; --band-ink:#101014;
+    --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:#0D0D11; --surface:#16161C; --line:#2B2B36; --ink:#F2F1F7;
+      --muted:#A3A3B0; --accent:#A98BF7; --band:#241C42; --band-ink:#EFEAFF;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground:#0D0D11; --surface:#16161C; --line:#2B2B36; --ink:#F2F1F7;
+    --muted:#A3A3B0; --accent:#A98BF7; --band:#241C42; --band-ink:#EFEAFF;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+       font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px 90px}
+  .band{background:var(--band);color:var(--band-ink);border-radius:24px;
+        padding:34px 30px;margin:28px 0 34px}
+  .band h1{margin:0 0 8px;font-size:clamp(28px,5vw,40px);line-height:1.1;
+           letter-spacing:-.025em;font-weight:800;text-wrap:balance}
+  .band p{margin:0;opacity:.8;font-size:16px}
+  h2{margin:38px 0 10px;font-size:21px;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
+  p,li{color:var(--muted)}
+  p{margin:0 0 14px}
+  ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:7px}
+  strong{color:var(--ink);font-weight:650}
+  a{color:var(--accent)}
+  .scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin-bottom:18px}
+  table{border-collapse:collapse;width:100%;min-width:520px;font-size:15.5px}
+  th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;
+     color:var(--muted);background:var(--surface);padding:11px 15px;
+     border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--muted)}
+  tbody tr:last-child td{border-bottom:none}
+  .note{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+        padding:16px 18px;margin:18px 0}
+  footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+         color:var(--muted);font-size:14px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+
+<div class="wrap">
+  <div class="band">
+    <h1>SideTalk Privacy Policy</h1>
+    <p>Last updated 18 August 2026</p>
+  </div>
+
+  <p>SideTalk is a daily polls and live-debate app. This policy explains exactly what the app processes, why, and who else is involved. It describes the app as it actually behaves — it is written against the implementation, not a template.</p>
+
+  <h2>There is no account</h2>
+  <p>SideTalk has no sign-up. It never asks for an email address, phone number, password, one-time code, or social login. The first time you open the app it creates an anonymous session on your device and assigns it a random internal identifier. You then choose a username.</p>
+
+  <h2>What SideTalk stores about you</h2>
+  <ul>
+    <li>The <strong>username</strong> you choose</li>
+    <li>A <strong>random internal identifier</strong> for this device</li>
+    <li>The <strong>debates you join</strong> and your <strong>poll votes</strong></li>
+    <li><strong>Messages you send</strong> while a debate is live</li>
+    <li><strong>Reports</strong> you file and accounts you <strong>block</strong></li>
+    <li>A <strong>push notification token</strong>, only if you turn notifications on</li>
+  </ul>
+  <p>The internal identifier exists to rate-limit messages, prevent duplicate votes, and enforce mutes and blocks. It is random, is not linked to your name, email, phone or any advertising profile, and cannot be used to contact you.</p>
+
+  <h2>What other people can see</h2>
+  <p>Your username and the messages you post while a debate is live. <strong>Anything you write in a live debate is public to everyone in that room.</strong> Your internal identifier is never displayed, and nothing about your device is shown to other users.</p>
+
+  <h2>Live chat is temporary</h2>
+  <p>A live debate keeps only a limited rolling window of its most recent messages — currently the newest 200. Older messages are deleted from the database as new ones arrive. When a debate ends, its chat closes and the messages are cleared. Finished debates keep the <strong>final poll result only</strong>, never the conversation.</p>
+
+  <h2>Advertising</h2>
+  <p>SideTalk is free and supported by ads served through <strong>Google AdMob</strong> (the Google Mobile Ads SDK). To serve them, Google processes:</p>
+  <ul>
+    <li>Your device <strong>advertising ID</strong></li>
+    <li><strong>Device and app information</strong></li>
+    <li><strong>Approximate location derived from your IP address</strong></li>
+    <li><strong>How you interact with ads</strong></li>
+  </ul>
+  <p>Google acts as an independent controller for this data. See <a href="https://business.safety.google/privacy/">Google's privacy policy</a> and <a href="https://business.safety.google/adsservices/">how Google uses information from sites or apps that use its services</a>.</p>
+  <p>Where the law requires consent — including the EEA, the UK and Switzerland — the app presents Google's consent form <strong>before requesting any ad</strong>. If you decline, ads are not requested. You can reopen that choice at any time from <strong>Settings → Privacy → Ad privacy choices</strong>. Ad content is capped at a maturity rating suitable for adults, and the app is not registered as directed at children.</p>
+
+  <h2>Push notifications</h2>
+  <p>If you enable notifications, SideTalk stores a push token for your device so it can tell you when a new debate opens. The token identifies the device, not you, and is delivered through Expo's push service and your platform's notification service. Notifications contain only public information, such as the debate title. Turning notifications off in Settings deletes the stored token.</p>
+
+  <h2>Moderation and safety</h2>
+  <p>Messages are checked before they are posted. When one is blocked, SideTalk records the reason and a short redacted excerpt so moderators can act on repeat behaviour. Reports you send include the reported message so a moderator can judge it. These records are visible to administrators only. Automated checks are not perfect — they can miss things and occasionally stop a message they should not.</p>
+
+  <h2>Who processes your data</h2>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Service</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Supabase</strong></td><td>Database, anonymous authentication, server functions</td></tr>
+        <tr><td><strong>Google AdMob</strong></td><td>Advertising</td></tr>
+        <tr><td><strong>Expo</strong></td><td>Push notification delivery</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>SideTalk does <strong>not</strong> use any analytics or crash-reporting SDK.</p>
+
+  <h2>Security</h2>
+  <p>Traffic is encrypted in transit. Every database table has row-level security and reads are restricted to the rows you are entitled to — live chat, for example, becomes unreadable once a debate ends. Writes are never trusted from the app: votes, messages and moderation actions all pass through server functions that re-check who you are. No administrative key is stored in the app.</p>
+  <div class="note">No method of transmission or storage is completely secure. This section describes the measures taken; it is not a guarantee.</div>
+
+  <h2>Children</h2>
+  <p>SideTalk is <strong>not directed at children</strong>. It carries open public discussion and user-generated content and is intended for adults. Do not use it if you are below the minimum age for this kind of service where you live.</p>
+
+  <h2>Your choices and deleting your data</h2>
+  <ul>
+    <li>Turning notifications off removes the stored push token immediately</li>
+    <li>Uninstalling ends the anonymous session on that device</li>
+    <li>To have the username, votes and moderation records tied to your internal identifier deleted, contact us at the address below or use <strong>Report a problem</strong> in the app</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>This policy may change as the app changes. The date at the top reflects the latest revision.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or requests to delete your data:<br>
+  <strong><a href="mailto:sidetalkofficial@gmail.com">sidetalkofficial@gmail.com</a></strong></p>
+
+  <footer>SideTalk — daily polls and live debates. This policy describes the app's actual data handling.</footer>
+</div>
