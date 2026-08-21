@@ -1,0 +1,136 @@
+<title>SideTalk Child Safety Standards</title>
+<style>
+  :root {
+    --ground:#fff; --surface:#F7F6FB; --line:#DCDCE4; --ink:#101014;
+    --muted:#5A5A66; --accent:#7C5CF0; --band:#DFD5FE; --band-ink:#101014;
+    --alert:#B4342B; --alert-bg:#FDEEEC; --alert-line:#F2C4BE;
+    --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:#0D0D11; --surface:#16161C; --line:#2B2B36; --ink:#F2F1F7;
+      --muted:#A3A3B0; --accent:#A98BF7; --band:#241C42; --band-ink:#EFEAFF;
+      --alert:#FF9A8E; --alert-bg:#2A1614; --alert-line:#5B2A24;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground:#0D0D11; --surface:#16161C; --line:#2B2B36; --ink:#F2F1F7;
+    --muted:#A3A3B0; --accent:#A98BF7; --band:#241C42; --band-ink:#EFEAFF;
+    --alert:#FF9A8E; --alert-bg:#2A1614; --alert-line:#5B2A24;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
+       font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px 90px}
+  .band{background:var(--band);color:var(--band-ink);border-radius:24px;
+        padding:34px 30px;margin:28px 0 34px}
+  .band h1{margin:0 0 8px;font-size:clamp(27px,5vw,39px);line-height:1.1;
+           letter-spacing:-.025em;font-weight:800;text-wrap:balance}
+  .band p{margin:0;opacity:.8;font-size:16px}
+  h2{margin:38px 0 10px;font-size:21px;font-weight:750;letter-spacing:-.015em;text-wrap:balance}
+  p,li{color:var(--muted)}
+  p{margin:0 0 14px}
+  ul,ol{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:7px}
+  strong{color:var(--ink);font-weight:650}
+  a{color:var(--accent)}
+  .alert{background:var(--alert-bg);border:1px solid var(--alert-line);
+         border-radius:16px;padding:20px 22px;margin:24px 0}
+  .alert h2{margin-top:0;color:var(--alert)}
+  .alert p{color:var(--ink)}
+  .note{background:var(--surface);border:1px solid var(--line);
+        border-radius:14px;padding:16px 18px;margin:18px 0}
+  .scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin-bottom:18px}
+  table{border-collapse:collapse;width:100%;min-width:520px;font-size:15.5px}
+  th{text-align:left;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;
+     color:var(--muted);background:var(--surface);padding:11px 15px;
+     border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--muted)}
+  tbody tr:last-child td{border-bottom:none}
+  footer{margin-top:52px;padding-top:20px;border-top:1px solid var(--line);
+         color:var(--muted);font-size:14px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+
+<div class="wrap">
+  <div class="band">
+    <h1>SideTalk Child Safety Standards</h1>
+    <p>Standards against child sexual abuse and exploitation · Last updated 18 August 2026</p>
+  </div>
+
+  <p>SideTalk is a daily polls and live-debate app with public chat rooms. These are our published standards for preventing, detecting and responding to child sexual abuse and exploitation (CSAE), including child sexual abuse material (CSAM). They apply to every user, in every debate room, worldwide.</p>
+
+  <div class="alert">
+    <h2>Zero tolerance</h2>
+    <p><strong>Child sexual abuse and exploitation is absolutely prohibited on SideTalk.</strong> There is no warning, no strike system and no second chance for it. Accounts are terminated permanently, the content is preserved for law enforcement, and the incident is reported to the relevant authorities.</p>
+  </div>
+
+  <h2>What is prohibited</h2>
+  <p>The following are banned outright and result in immediate permanent termination:</p>
+  <ul>
+    <li>Child sexual abuse material (CSAM) in any form — images, video, text, links or descriptions</li>
+    <li>Sexualising, or sexualised discussion of, any person under 18</li>
+    <li>Grooming, or any attempt to solicit, lure or sexually exploit a minor</li>
+    <li>Sextortion, or threatening to share intimate imagery of a minor</li>
+    <li>Trafficking, advertising or soliciting minors for sexual purposes</li>
+    <li>Sharing or requesting links, handles or off-platform contacts for any of the above</li>
+    <li>Normalising, promoting, glorifying or making light of the sexual abuse of children</li>
+  </ul>
+  <p>This applies to real, fictional, animated, AI-generated and computer-generated depictions alike.</p>
+
+  <h2>Age requirement</h2>
+  <p>SideTalk is <strong>intended for users aged 18 and over</strong>. It is not directed at children and is not designed, marketed or rated for them. Accounts found to belong to a minor are removed.</p>
+
+  <h2>How we prevent and detect it</h2>
+  <ul>
+    <li><strong>No private messaging.</strong> SideTalk has no direct messages, no private rooms and no one-to-one contact. All chat is public within a live debate and visible to every participant — removing the private channel that grooming normally depends on.</li>
+    <li><strong>No image, video or file sharing between users.</strong> Users can send text and a fixed set of stickers only. It is not possible for a user to transmit an image or video to another user, which structurally prevents CSAM from being shared through the app.</li>
+    <li><strong>No profile photos and no contact details.</strong> There are no user-uploaded avatars and no fields for phone numbers, emails or social handles.</li>
+    <li><strong>Automated moderation on every message,</strong> applied before a message is published, with rate limiting and repeat-offence tracking.</li>
+    <li><strong>Chat is time-limited.</strong> Rooms exist only while a debate is live and close when it ends.</li>
+    <li><strong>Administrator review</strong> of reported content, with the ability to mute, block, remove content or end a debate.</li>
+  </ul>
+
+  <h2>How to report</h2>
+  <p>Anyone can report child safety concerns, whether or not they use the app.</p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Route</th><th>How</th></tr></thead>
+      <tbody>
+        <tr><td><strong>In the app</strong></td><td>Long-press any message → <strong>Report</strong>. Choose a reason and submit — it reaches administrators immediately.</td></tr>
+        <tr><td><strong>In the app</strong></td><td><strong>Settings → Report a problem</strong> for concerns not tied to one message.</td></tr>
+        <tr><td><strong>By email</strong></td><td><a href="mailto:sidetalkofficial@gmail.com">sidetalkofficial@gmail.com</a> — mark the subject <strong>CHILD SAFETY</strong> for priority handling.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Reports of suspected CSAE are prioritised above all other moderation work. You do not need an account to report by email.</p>
+
+  <h2>How we respond</h2>
+  <ol>
+    <li><strong>Prioritised review.</strong> Suspected CSAE reports are escalated ahead of the ordinary moderation queue.</li>
+    <li><strong>Immediate removal.</strong> Confirmed violating content is removed from public view.</li>
+    <li><strong>Permanent termination.</strong> The account is terminated with no appeal, and we act to prevent the user returning.</li>
+    <li><strong>Preservation.</strong> Relevant records are preserved for law enforcement, even where content is removed from public view.</li>
+    <li><strong>Reporting to authorities.</strong> Apparent CSAE is reported to the appropriate national authority and, where applicable, to the <a href="https://www.missingkids.org/">National Center for Missing &amp; Exploited Children (NCMEC)</a>. In India, where this app is operated, matters are reported in accordance with the POCSO Act 2012 and the Information Technology Act 2000 and its rules.</li>
+    <li><strong>Cooperation.</strong> We cooperate with valid legal requests from law enforcement and child protection agencies.</li>
+  </ol>
+
+  <h2>Designated point of contact</h2>
+  <p>The designated contact for child safety matters, including questions from regulators, law enforcement and Google, is:</p>
+  <p><strong><a href="mailto:sidetalkofficial@gmail.com">sidetalkofficial@gmail.com</a></strong></p>
+  <p>This contact is able to speak to SideTalk's CSAM prevention practices and compliance. Please mark child safety correspondence clearly in the subject line.</p>
+
+  <h2>If a child is in immediate danger</h2>
+  <div class="note">
+    <p>Contact your local emergency services first. Reporting to SideTalk is not a substitute for contacting the police.</p>
+    <p><strong>India:</strong> Childline <strong>1098</strong> · Police <strong>112</strong> · <a href="https://cybercrime.gov.in/">cybercrime.gov.in</a><br>
+    <strong>United States:</strong> NCMEC CyberTipline <a href="https://report.cybertip.org/">report.cybertip.org</a> or <strong>1-800-843-5678</strong><br>
+    <strong>United Kingdom:</strong> <a href="https://www.iwf.org.uk/">Internet Watch Foundation</a> · Police <strong>999</strong><br>
+    <strong>Elsewhere:</strong> <a href="https://www.inhope.org/EN/our-members">INHOPE member hotlines</a></p>
+  </div>
+
+  <h2>Review</h2>
+  <p>These standards are reviewed as the app changes and as legal obligations develop. The date at the top of this page reflects the latest revision.</p>
+
+  <footer>SideTalk — child safety standards. Published in accordance with Google Play's child safety standards policy. See also our <a href="../">privacy policy</a>.</footer>
+</div>
